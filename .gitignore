@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.system_generated
+.tempmediaStorage
+browser
+*.webp
+*.png
+*.jpg
+*.jpeg
