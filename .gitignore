@@ -6,7 +6,5 @@ dist
 .system_generated
 .tempmediaStorage
 browser
-*.webp
-*.png
-*.jpg
-*.jpeg
+# Assets should NOT be ignored
+# (removed *.webp, *.png, etc. from here)
